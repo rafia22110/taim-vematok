@@ -1,1 +1,105 @@
-__CLEAN_INDEX_HTML_CONTENT__
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>טעים ומתוק | קופי שופ תל אביב</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,700;1,600;1,800&display=swap" rel="stylesheet">
+<style>
+:root{--leaf-dark:#0a1c11;--leaf-forest:#122f1c;--gold:#e8c258;--pink:#ff6fa9;--cream:#fbf3e6;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Heebo,-apple-system,sans-serif;background:radial-gradient(circle at 50% 0%,#1b4428 0%,#0a1c11 75%);color:var(--cream);overflow-x:hidden}
+nav{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;background:rgba(10,28,17,0.96);backdrop-filter:blur(10px);border-bottom:1px solid rgba(232,194,88,0.2)}
+.nav-links{display:flex;align-items:center;gap:20px}
+.nav-links a{color:var(--cream);text-decoration:none;font-weight:500;font-size:0.95rem}
+.nav-links a:hover{color:var(--gold)}
+.btn-reserve{background:linear-gradient(135deg,#e8c258,#caa548);color:#0a1c11;border:0;padding:8px 20px;border-radius:30px;font-weight:800;font-size:0.92rem;cursor:pointer}
+#logo{background:none;border:0;color:var(--gold);display:flex;align-items:center;gap:12px;cursor:pointer;font:900 1.4rem Heebo}
+.hero{position:relative;height:100vh;min-height:640px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 50% 50%,#1e4d2b 0%,#0a1c11 75%)}
+#three{position:absolute;inset:0;width:100%;height:100%}
+.hero-txt{position:relative;z-index:2;text-align:center;pointer-events:none;margin-top:-6vh}
+.hero h1{font-size:clamp(3.8rem,11vw,9.8rem);font-weight:900;margin:0;background:linear-gradient(180deg,#ffffff 0%,#eefbe8 60%,var(--gold) 100%);-webkit-background-clip:text;color:transparent}
+.hero .tl{font:italic 700 1.25rem 'Playfair Display',serif;letter-spacing:0.35em;color:var(--gold);margin-top:16px}
+section{padding:95px 5vw;max-width:1280px;margin:auto}
+.sec-title{font-size:clamp(2.4rem,5vw,4rem);font-weight:900;margin:6px 0 12px;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:28px}
+.card{border-radius:24px;background:rgba(255,255,255,0.06);border:1px solid rgba(232,194,88,0.2);padding:24px;backdrop-filter:blur(12px)}
+.card h3{margin:0 0 8px;color:#fff;font-size:1.5rem}
+.card p{opacity:.85;line-height:1.6}
+.price{color:var(--gold);font-weight:900;font-size:1.2rem}
+.modal{position:fixed;inset:0;z-index:999;background:rgba(6,18,11,0.92);backdrop-filter:blur(16px);display:none;place-items:center;padding:20px}
+.modal.active{display:grid}
+.modal-box{background:#122f1c;border:2px solid var(--gold);border-radius:28px;max-width:680px;width:100%;padding:36px;color:#fff}
+.modal-box textarea{width:100%;height:180px;background:rgba(0,0,0,0.4);border:1px solid rgba(232,194,88,0.3);border-radius:14px;padding:14px;color:#fff;margin:14px 0}
+.btn-mail{background:linear-gradient(135deg,#e8c258,#caa548);color:#0a1c11;border:0;padding:12px 24px;border-radius:30px;font-weight:900;cursor:pointer;text-decoration:none;display:inline-block}
+</style>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+</head><body>
+<nav>
+  <button id="logo">טעים ומתוק</button>
+  <div class="nav-links">
+    <a href="#menu">תפריט המנצ'ס</a>
+    <a href="#strains">קטלוג הזנים</a>
+    <a href="#seats">פינות ישיבה</a>
+    <button class="btn-reserve" id="openBtn">הזמן מקום ↗</button>
+  </div>
+</nav>
+<header class="hero">
+  <canvas id="three"></canvas>
+  <div class="hero-txt">
+    <h1>טעים ומתוק</h1>
+    <div class="tl">CANNABIS COFFEE SHOP · TEL AVIV</div>
+  </div>
+</header>
+<section id="menu">
+  <h2 class="sec-title">תפריט המנצ'ס</h2>
+  <div class="grid">
+    <div class="card"><h3>עוגיית פיסטוק קרם</h3><p>מיצוי סאטיבה גרנדה · 15 מ״ג THC</p><span class="price">₪24</span></div>
+    <div class="card"><h3>דום רובי ופטל</h3><p>מיצוי היברידי הנספח הסאחי · 12 מ״ג THC</p><span class="price">₪28</span></div>
+    <div class="card"><h3>שוקולד צ'יפ ומלח ים</h3><p>מיצוי אינדיקה ואן גוך · 20 מ״ג THC</p><span class="price">₪22</span></div>
+  </div>
+</section>
+<section id="strains">
+  <h2 class="sec-title">קטלוג הזנים</h2>
+  <div class="grid">
+    <div class="card"><h3>גרנדה</h3><p>פרחי סאטיבה מוארכים ועשירים בטריכומות מנצנצות. ארומה פירותית מתוקה של דובדבנים.</p></div>
+    <div class="card"><h3>ואן גוך</h3><p>זן נדיר בעל פרחי סגול עמוק, שערות ענבר ושרף סמיך. ענבים כהים ופירות יער.</p></div>
+    <div class="card"><h3>ספיידר-אבא</h3><p>פרחים בהירים מכוסי שכבת קריסטלים לבנה. ארומת לימון ואורן חד לחדות מחשבתית.</p></div>
+    <div class="card"><h3>דונטלה קרם</h3><p>שערות ענבר כתומות, ניחוח וניל קרמי וסוכר שרוף שמזכיר גלייז של דונאטס.</p></div>
+  </div>
+</section>
+<section id="seats">
+  <h2 class="sec-title">פינות ישיבה</h2>
+  <div class="grid">
+    <div class="card"><h3>ספת החבורה הגדולה</h3><p>כריות קטיפה עמוקות, שולחן שיש ומקום ל-8 חברים.</p></div>
+    <div class="card"><h3>מרפסת הגג</h3><p>בריזה תל אביבית ומבט פנורמי על אורות העיר.</p></div>
+  </div>
+</section>
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <h2>יש מקום לדיון? הקופי שופ הזה עדיין דמיוני. הפנייה לכנסת אמיתית.</h2>
+    <p>לחיצה על פתיחת המייל תפתח טיוטה מוכנה אל היחידה לפניות הציבור בכנסת (pi@knesset.gov.il).</p>
+    <textarea id="mailText">שלום רב,\n\nאבקש להעביר לחברות ולחברי הכנסת את בקשתי לחדש את הדיון ברפורמה להסדרת הקנאביס בישראל.\n\nאני מבקש שהכנסת תבחן בכובד ראש את חלופות ההסדרה למבוגרים, תוך התייחסות לבריאות הציבור, להגנה על קטינים ולפיקוח על איכות המוצרים.\n\nבתודה,</textarea>
+    <a class="btn-mail" id="sendLink" href="#">הזמן מקום · פתיחת טיוטת מייל ↗</a>
+  </div>
+</div>
+<script type="module">
+import * as THREE from 'three';
+const cv = document.getElementById('three');
+const r = new THREE.WebGLRenderer({canvas: cv, antialias: true, alpha: true});
+r.setPixelRatio(Math.min(devicePixelRatio, 2));
+const s = new THREE.Scene(), cam = new THREE.PerspectiveCamera(40, innerWidth/innerHeight, 0.1, 50);
+cam.position.set(0, 0, 7.5);
+s.add(new THREE.HemisphereLight(0xe8fbe8, 0x122f1c, 1.3));
+const d = new THREE.DirectionalLight(0xfff6dd, 3.2); d.position.set(4, 6, 6); s.add(d);
+const g = new THREE.Group();
+g.add(new THREE.Mesh(new THREE.TorusGeometry(1.7, 0.78, 48, 120), new THREE.MeshStandardMaterial({color: 0xd9964a})));
+g.add(new THREE.Mesh(new THREE.TorusGeometry(1.7, 0.81, 48, 120), new THREE.MeshPhysicalMaterial({color: 0xff7fb5, roughness: 0.2, clearcoat: 1})));
+g.rotation.x = -1.0; s.add(g);
+function onR(){r.setSize(innerWidth, innerHeight); cam.aspect = innerWidth/innerHeight; cam.updateProjectionMatrix()}
+onR(); addEventListener('resize', onR);
+r.setAnimationLoop(t=>{g.rotation.z = t/2400; r.render(s, cam)});
+const m = document.getElementById('modal');
+document.getElementById('openBtn').onclick=()=>m.classList.add('active');
+m.onclick=(e)=>{if(e.target===m)m.classList.remove('active')};
+const sl = document.getElementById('sendLink');
+document.getElementById('mailText').oninput=(e)=>{sl.href='mailto:pi@knesset.gov.il?subject='+encodeURIComponent('בקשה לחדש את הדיון בהסדרת הקנאביס בישראל')+'&body='+encodeURIComponent(e.target.value)};
+sl.href='mailto:pi@knesset.gov.il?subject='+encodeURIComponent('בקשה לחדש את הדיון בהסדרת הקנאביס בישראל')+'&body='+encodeURIComponent(document.getElementById('mailText').value);
+</script></body></html>
