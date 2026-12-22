@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>טעים ומתוק | קופי שופ תל אביב</title>
+<meta name="description" content="טעים ומתוק — קופי שופ תל אביב דמיוני עם חוויית דונאטס תלת־ממדית, תפריט מנצ׳ס ויוזמת פנייה אמיתית להסדרת הקנאביס בכנסת." />
+<meta property="og:title" content="טעים ומתוק — קופי שופ תל אביב" />
+<meta property="og:description" content="טעים ומתוק — קופי שופ תל אביב דמיוני עם חוויית דונאטס תלת־ממדית, תפריט מנצ׳ס ויוזמת פנייה אמיתית להסדרת הקנאביס בכנסת." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,700;1,600;1,800&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -8,13 +13,13 @@
   --leaf-forest:#122f1c;
   --leaf-rich:#1b4428;
   --leaf-bright:#2e7345;
-  --gold:#e8c258;
-  --gold-glow:rgba(232,194,88,0.35);
-  --gold-border:rgba(232,194,88,0.22);
+  --gold:#E0A637;
+  --gold-glow:rgba(224,166,55,0.42);
+  --gold-border:rgba(224,166,55,0.28);
   --pink:#ff6fa9;
   --cream:#fbf3e6;
   --glass:rgba(255,255,255,0.06);
-  --glass-border:rgba(232,194,88,0.2);
+  --glass-border:rgba(224,166,55,0.24);
 }
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{
@@ -40,7 +45,7 @@ nav{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;justify-content:spac
 
 /* CTA Button: הזמן מקום (Legalization Campaign Gate) */
 .btn-reserve{
-  background:linear-gradient(135deg,#e8c258,#caa548);
+  background:linear-gradient(135deg,#E0A637,#caa548);
   color:#0a1c11;
   border:1px solid #ffebaa;
   padding:8px 20px;
@@ -48,13 +53,13 @@ nav{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;justify-content:spac
   font-weight:800;
   font-size:0.92rem;
   cursor:pointer;
-  box-shadow:0 4px 15px rgba(232,194,88,0.35);
+  box-shadow:0 4px 15px rgba(224,166,55,0.35);
   transition:transform .2s,box-shadow .2s;
   display:inline-flex;
   align-items:center;
   gap:6px;
 }
-.btn-reserve:hover{transform:translateY(-2px);box-shadow:0 6px 22px rgba(232,194,88,0.55)}
+.btn-reserve:hover{transform:translateY(-2px);box-shadow:0 6px 22px rgba(224,166,55,0.55)}
 
 /* Logo with Rolled Joint Icon */
 #logo{background:none;border:0;color:var(--gold);display:flex;align-items:center;gap:12px;cursor:pointer;font:900 1.4rem Heebo;letter-spacing:-0.02em}
@@ -78,14 +83,14 @@ nav{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;justify-content:spac
 .hero-joint .hj-body{flex:1;height:100%;background:linear-gradient(180deg,#fcfaf5 0%,#ede8dc 100%);border-radius:0 4px 4px 0;position:relative;box-shadow:inset 0 1px 3px rgba(0,0,0,0.2)}
 .hero-joint .hj-ember{width:8px;height:100%;background:#ff4d1a;border-radius:2px;box-shadow:0 0 12px #ff4d1a,0 0 24px #ff3300;animation:emberGlow 1.5s ease-in-out infinite alternate}
 
-.hero .tl{font:italic 700 1.25rem 'Playfair Display',serif;letter-spacing:0.35em;color:var(--gold);margin-top:16px;text-shadow:0 0 25px rgba(232,194,88,0.6)}
+.hero .tl{font:italic 700 1.25rem 'Playfair Display',serif;letter-spacing:0.35em;color:var(--gold);margin-top:16px;text-shadow:0 0 25px rgba(224,166,55,0.6)}
 .scroll-hint{position:absolute;bottom:26px;z-index:2;font-size:0.85rem;color:var(--gold);opacity:.85;letter-spacing:0.25em}
 
 /* Section: Cabaret Donuts Choir Marquee */
 .cabaret-stage{position:relative;padding:85px 0 45px;background:linear-gradient(180deg,rgba(10,28,17,0.9) 0%,#183d24 50%,rgba(10,28,17,0.9) 100%);overflow:hidden;border-top:1px solid var(--gold-border);border-bottom:1px solid var(--gold-border)}
 .stage-head{text-align:center;position:relative;z-index:3;margin-bottom:30px}
 .stage-head .tagline{font:italic 700 1.15rem 'Playfair Display',serif;color:var(--gold);letter-spacing:0.3em}
-.stage-head h2{font-size:clamp(2.6rem,7vw,5.5rem);font-weight:900;margin:4px 0 0;color:#fff;text-shadow:0 0 30px rgba(46,115,69,0.9),0 0 60px rgba(232,194,88,0.5)}
+.stage-head h2{font-size:clamp(2.6rem,7vw,5.5rem);font-weight:900;margin:4px 0 0;color:#fff;text-shadow:0 0 30px rgba(46,115,69,0.9),0 0 60px rgba(224,166,55,0.5)}
 
 /* Flowing Looping Donut Choir Stream */
 .choir-stream{position:relative;width:100%;overflow:hidden;padding:16px 0;mask-image:linear-gradient(90deg,transparent 0%,#000 8%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 8%,#000 92%,transparent 100%)}
@@ -104,11 +109,11 @@ h2.sec-title{font-size:clamp(2.4rem,5vw,4rem);font-weight:900;margin:6px 0 12px;
 /* Infused Edibles & Munchies Menu Cards */
 .munchies-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:28px}
 .munch-card{position:relative;border-radius:24px;background:linear-gradient(160deg,rgba(255,255,255,0.08),rgba(255,255,255,0.02));border:1px solid var(--glass-border);backdrop-filter:blur(14px);overflow:hidden;display:flex;gap:20px;padding:18px;align-items:center;transition:transform .3s,border-color .3s,box-shadow .3s}
-.munch-card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 20px 45px rgba(0,0,0,0.8),0 0 25px rgba(232,194,88,0.25)}
-.munch-thumb{width:110px;height:110px;flex-shrink:0;border-radius:18px;overflow:hidden;background:#0a1c11;border:1px solid rgba(232,194,88,0.3);position:relative}
+.munch-card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 20px 45px rgba(0,0,0,0.8),0 0 25px rgba(224,166,55,0.25)}
+.munch-thumb{width:110px;height:110px;flex-shrink:0;border-radius:18px;overflow:hidden;background:#0a1c11;border:1px solid rgba(224,166,55,0.3);position:relative}
 .munch-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
 .munch-card:hover .munch-thumb img{transform:scale(1.1)}
-.edible-tag{position:absolute;bottom:4px;right:4px;padding:2px 8px;border-radius:12px;font-size:0.65rem;font-weight:800;background:rgba(10,28,17,0.92);color:var(--gold);border:1px solid rgba(232,194,88,0.4);backdrop-filter:blur(4px)}
+.edible-tag{position:absolute;bottom:4px;right:4px;padding:2px 8px;border-radius:12px;font-size:0.65rem;font-weight:800;background:rgba(10,28,17,0.92);color:var(--gold);border:1px solid rgba(224,166,55,0.4);backdrop-filter:blur(4px)}
 .munch-body{flex:1}
 .munch-body h3{margin:0 0 4px;font-size:1.22rem;color:#fff}
 .strain-infusion{font-size:0.78rem;font-weight:700;color:var(--gold);letter-spacing:0.05em;margin-bottom:6px}
@@ -133,7 +138,7 @@ h2.sec-title{font-size:clamp(2.4rem,5vw,4rem);font-weight:900;margin:6px 0 12px;
 /* Display Counter with Gnome Video (TOUCH DIRECTLY, NO BUTTONS) */
 .counter-wrapper{border-radius:32px;background:linear-gradient(145deg,rgba(24,61,36,0.55),rgba(10,28,17,0.9));border:2px solid var(--gold-border);box-shadow:0 30px 80px rgba(0,0,0,0.9);padding:44px 36px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
 @media(max-width:880px){.counter-wrapper{grid-template-columns:1fr;text-align:center}}
-.gnome-screen{position:relative;border-radius:24px;overflow:hidden;border:2px solid var(--gold);box-shadow:0 0 40px rgba(232,194,88,0.3);aspect-ratio:16/9;cursor:pointer;background:#000}
+.gnome-screen{position:relative;border-radius:24px;overflow:hidden;border:2px solid var(--gold);box-shadow:0 0 40px rgba(224,166,55,0.3);aspect-ratio:16/9;cursor:pointer;background:#000}
 .gnome-screen video{width:100%;height:100%;object-fit:cover;display:block}
 .gnome-hint{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(10,28,17,0.9);border:1px solid var(--gold);color:var(--gold);padding:6px 18px;border-radius:20px;font-size:0.82rem;font-weight:700;pointer-events:none;transition:opacity .3s}
 .counter-text h3{font-size:2.2rem;color:#fff;margin:0 0 14px}
@@ -175,7 +180,7 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
   max-width:680px;
   width:100%;
   padding:40px 36px;
-  box-shadow:0 30px 100px rgba(0,0,0,0.95),0 0 40px rgba(232,194,88,0.25);
+  box-shadow:0 30px 100px rgba(0,0,0,0.95),0 0 40px rgba(224,166,55,0.25);
   position:relative;
   color:var(--cream);
   max-height:90vh;
@@ -197,7 +202,7 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
   place-items:center;
   transition:background .2s;
 }
-.modal-close:hover{background:rgba(232,194,88,0.2)}
+.modal-close:hover{background:rgba(224,166,55,0.2)}
 .modal-badge{
   display:inline-block;
   padding:4px 14px;
@@ -205,7 +210,7 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
   font-size:0.78rem;
   font-weight:800;
   letter-spacing:0.15em;
-  background:rgba(232,194,88,0.15);
+  background:rgba(224,166,55,0.15);
   color:var(--gold);
   border:1px solid var(--gold-border);
   margin-bottom:12px;
@@ -264,7 +269,7 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
 }
 .knesset-textarea:focus{
   border-color:var(--gold);
-  box-shadow:0 0 15px rgba(232,194,88,0.25);
+  box-shadow:0 0 15px rgba(224,166,55,0.25);
 }
 .modal-actions{
   display:flex;
@@ -275,7 +280,7 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
 .btn-send-mail{
   flex:1;
   min-width:220px;
-  background:linear-gradient(135deg,#e8c258,#caa548);
+  background:linear-gradient(135deg,#E0A637,#caa548);
   color:#0a1c11;
   border:0;
   padding:14px 26px;
@@ -283,7 +288,7 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
   font-weight:900;
   font-size:1.05rem;
   cursor:pointer;
-  box-shadow:0 6px 20px rgba(232,194,88,0.4);
+  box-shadow:0 6px 20px rgba(224,166,55,0.4);
   transition:transform .2s,box-shadow .2s;
   text-align:center;
   text-decoration:none;
@@ -294,7 +299,7 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
 }
 .btn-send-mail:hover{
   transform:translateY(-2px);
-  box-shadow:0 10px 28px rgba(232,194,88,0.6);
+  box-shadow:0 10px 28px rgba(224,166,55,0.6);
 }
 .btn-copy-mail{
   background:rgba(255,255,255,0.08);
@@ -308,7 +313,7 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
   transition:background .2s,border-color .2s;
 }
 .btn-copy-mail:hover{
-  background:rgba(232,194,88,0.15);
+  background:rgba(224,166,55,0.15);
   border-color:var(--gold);
 }
 .copy-feedback{
@@ -320,19 +325,958 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
   min-height:1.4em;
   margin-top:6px;
 }
+
+/* ========================================================
+   ASTRO COSMIC-BOTANICAL LAYER, CURSOR GRADIENTS & BOOKING
+   ======================================================== */
+:root{
+  --mx:50vw;
+  --my:35vh;
+  --mx-pct:50%;
+  --my-pct:35%;
+}
+.scroll-progress{
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  height:2px;
+  z-index:120;
+  background:linear-gradient(90deg,#2e7345 0%,#E0A637 55%,#ff6fa9 100%);
+  transform-origin:right center;
+  transform:scaleX(0);
+  pointer-events:none;
+}
+.cursor-aura{
+  position:fixed;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:
+    radial-gradient(620px circle at var(--mx) var(--my), rgba(224,166,55,0.13), rgba(46,115,69,0.08) 38%, transparent 72%),
+    radial-gradient(420px circle at calc(100% - var(--mx-pct)) var(--my-pct), rgba(255,111,169,0.07), transparent 65%);
+  transition:opacity .25s ease;
+}
+.astro-grid-overlay{
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  opacity:0.22;
+  background-image:
+    linear-gradient(rgba(224,166,55,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(224,166,55,0.05) 1px, transparent 1px);
+  background-size:72px 72px;
+  mask-image:radial-gradient(ellipse 80% 60% at 50% 20%, #000 0%, transparent 80%);
+  -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 20%, #000 0%, transparent 80%);
+}
+nav{transition:background .3s ease,border-color .3s ease,box-shadow .3s ease}
+nav.scrolled{
+  background:rgba(7,20,12,0.92);
+  border-bottom-color:rgba(224,166,55,0.32);
+  box-shadow:0 12px 38px rgba(0,0,0,0.55);
+}
+
+/* Upgraded Hero Presence & Realistic Coffeeshop CTAs */
+.hero{
+  background:
+    radial-gradient(circle at var(--mx-pct) var(--my-pct), rgba(56,148,84,0.34) 0%, transparent 45%),
+    radial-gradient(circle at 50% 48%, #1d4e2d 0%, #0b2013 56%, #050f09 100%);
+}
+.hero-txt{
+  margin-top:2vh;
+  padding:0 5vw;
+  max-width:1040px;
+}
+.hero-cta-row{
+  margin-top:28px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:16px;
+  flex-wrap:wrap;
+  pointer-events:auto;
+}
+.btn-hero-primary{
+  background:linear-gradient(135deg,#f3d374 0%,#d7aa44 55%,#b88a28 100%);
+  color:#08160d;
+  border:1px solid rgba(255,242,196,0.8);
+  padding:13px 30px;
+  border-radius:999px;
+  font-family:inherit;
+  font-weight:900;
+  font-size:1rem;
+  cursor:pointer;
+  box-shadow:0 10px 30px rgba(224,166,55,0.38), inset 0 1px 0 rgba(255,255,255,0.45);
+  transition:transform .2s cubic-bezier(0.16,1,0.3,1),box-shadow .2s ease;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  white-space:nowrap;
+}
+.btn-hero-primary:hover{
+  transform:translateY(-2px) scale(1.02);
+  box-shadow:0 16px 38px rgba(224,166,55,0.55), 0 0 24px rgba(255,111,169,0.22);
+}
+.btn-hero-secondary{
+  background:rgba(10,28,17,0.72);
+  color:var(--cream);
+  border:1px solid rgba(224,166,55,0.38);
+  padding:13px 26px;
+  border-radius:999px;
+  font-weight:700;
+  font-size:0.96rem;
+  text-decoration:none;
+  transition:transform .2s cubic-bezier(0.16,1,0.3,1),border-color .2s ease,background .2s ease;
+  white-space:nowrap;
+}
+.btn-hero-secondary:hover{
+  transform:translateY(-2px);
+  border-color:var(--gold);
+  background:rgba(24,61,36,0.82);
+}
+.hero-venue-meta{
+  margin-top:20px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+  font-size:0.84rem;
+  color:rgba(251,243,230,0.76);
+  letter-spacing:0.03em;
+  pointer-events:auto;
+}
+.hero-venue-meta .sep{color:var(--gold);opacity:0.75}
+
+/* Astro Spotlight & Dynamic Cursor Gradient Cards */
+.munch-card, .strain-card, .seat-card, .counter-wrapper, .booking-console{
+  --card-x:50%;
+  --card-y:50%;
+  --tilt-x:0deg;
+  --tilt-y:0deg;
+  position:relative;
+  isolation:isolate;
+}
+.munch-card::before, .strain-card::before, .seat-card::before, .counter-wrapper::before, .booking-console::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  pointer-events:none;
+  z-index:2;
+  opacity:0;
+  background:radial-gradient(360px circle at var(--card-x) var(--card-y), rgba(224,166,55,0.18), rgba(255,111,169,0.08) 42%, transparent 72%);
+  transition:opacity .28s ease;
+}
+.munch-card:hover::before, .strain-card:hover::before, .seat-card:hover::before, .counter-wrapper:hover::before, .booking-console:hover::before{
+  opacity:1;
+}
+.munch-card:hover{
+  transform:perspective(900px) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)) translateY(-6px);
+}
+.strain-card:hover{
+  transform:perspective(900px) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)) translateY(-8px);
+}
+.seat-card{
+  cursor:pointer;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:16px;
+}
+.seat-card:hover{
+  transform:perspective(900px) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)) translateY(-6px);
+  box-shadow:0 22px 50px rgba(0,0,0,0.75), 0 0 28px rgba(224,166,55,0.16);
+}
+.seat-book-hint{
+  font-size:0.84rem;
+  font-weight:700;
+  color:var(--gold);
+  opacity:0.85;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  transition:opacity .2s, transform .2s;
+}
+.seat-card:hover .seat-book-hint{
+  opacity:1;
+  transform:translateX(-4px);
+}
+
+/* Realistic Table Reservation Console inside Seats Section */
+.booking-console{
+  margin-top:42px;
+  border-radius:28px;
+  padding:32px;
+  background:linear-gradient(155deg,rgba(24,61,36,0.52) 0%,rgba(8,22,13,0.92) 100%);
+  border:1px solid rgba(224,166,55,0.34);
+  box-shadow:0 28px 70px rgba(0,0,0,0.78);
+  display:grid;
+  grid-template-columns:1.25fr 0.75fr;
+  gap:28px;
+  align-items:center;
+}
+@media(max-width:860px){
+  .booking-console{grid-template-columns:1fr;padding:24px}
+}
+.booking-console h3{
+  margin:0 0 6px;
+  font-size:1.65rem;
+  color:#fff;
+  font-weight:900;
+}
+.booking-console .booking-sub{
+  margin:0 0 22px;
+  font-size:0.93rem;
+  opacity:0.8;
+}
+.booking-groups{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+.booking-row{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+.booking-label{
+  font-size:0.82rem;
+  font-weight:700;
+  color:var(--gold);
+  min-width:84px;
+}
+.booking-choice{
+  background:rgba(255,255,255,0.05);
+  color:var(--cream);
+  border:1px solid rgba(224,166,55,0.22);
+  padding:7px 14px;
+  border-radius:10px;
+  font-family:inherit;
+  font-size:0.86rem;
+  font-weight:600;
+  cursor:pointer;
+  transition:background .18s,border-color .18s,color .18s,transform .18s;
+  white-space:nowrap;
+}
+.booking-choice:hover{
+  border-color:var(--gold);
+  background:rgba(224,166,55,0.12);
+}
+.booking-choice.active{
+  background:rgba(224,166,55,0.22);
+  border-color:var(--gold);
+  color:#fff;
+  box-shadow:0 0 18px rgba(224,166,55,0.22);
+}
+.booking-cta-box{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  padding:22px;
+  border-radius:20px;
+  background:rgba(0,0,0,0.34);
+  border:1px solid rgba(224,166,55,0.22);
+  text-align:center;
+}
+.booking-summary{
+  font-size:0.9rem;
+  line-height:1.6;
+  color:var(--cream);
+  font-weight:600;
+}
+.btn-full{width:100%;justify-content:center}
+.booking-note{
+  font-size:0.78rem;
+  opacity:0.68;
+}
+
+/* Modal Context Line when triggered from Booking Console or Seat Card */
+.modal-booking-wink{
+  display:none;
+  margin-bottom:14px;
+  padding:10px 14px;
+  border-radius:12px;
+  background:rgba(255,111,169,0.12);
+  border:1px solid rgba(255,111,169,0.32);
+  color:#ffd6e8;
+  font-size:0.88rem;
+  font-weight:700;
+}
+.modal-booking-wink.show{display:block}
+
+/* Smooth Scroll Reveal (Compositor-Only) */
+.astro-reveal{
+  opacity:0;
+  transform:translateY(20px);
+  transition:opacity .55s cubic-bezier(0.16,1,0.3,1), transform .55s cubic-bezier(0.16,1,0.3,1);
+}
+.astro-reveal.is-visible{
+  opacity:1;
+  transform:translateY(0);
+}
+@media(prefers-reduced-motion:reduce){
+  .astro-reveal{opacity:1;transform:none;transition:none}
+}
+
+/* Refined Footer with Creator Credit */
+footer{
+  position:relative;
+  z-index:2;
+  text-align:center;
+  padding:64px 5vw 52px;
+  border-top:1px solid var(--gold-border);
+  background:linear-gradient(180deg,#07150c 0%,#040c07 100%);
+  color:var(--gold);
+  font-size:0.92rem;
+}
+.footer-brand-line{
+  opacity:0.92;
+  margin-bottom:16px;
+}
+.footer-creator{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+  padding-top:14px;
+  border-top:1px solid rgba(224,166,55,0.18);
+  color:var(--cream);
+  font-size:0.92rem;
+  letter-spacing:0.02em;
+}
+.footer-creator strong{
+  color:var(--gold);
+  font-weight:900;
+}
+
+
+/* ========================================================
+   #51F7AE MINT-GREEN HOVER TRANSITIONS ON ALL WHITE TEXTS & BUTTONS
+   ======================================================== */
+:root{
+  --mint:#51F7AE;
+  --mint-glow:rgba(81,247,174,0.38);
+}
+
+/* Smooth transitions on all white/cream typography & interactive buttons */
+.nav-links a,
+.hero h1,
+.hero-venue-meta span,
+.stage-head h2,
+h2.sec-title,
+.lead,
+.munch-body h3,
+.munch-body p,
+.strain-info h3,
+.strain-info p,
+.counter-text h3,
+.counter-text p,
+.seat-card p,
+.booking-console h3,
+.booking-console .booking-sub,
+.booking-summary,
+.booking-note,
+.booking-choice,
+.btn-hero-secondary,
+.btn-copy-mail,
+.modal-close,
+.knesset-modal h2,
+.modal-desc,
+.meta-val,
+.footer-creator span{
+  transition:color .22s ease, text-shadow .22s ease, border-color .22s ease, background .22s ease, filter .22s ease, transform .22s cubic-bezier(0.16,1,0.3,1), box-shadow .22s ease;
+}
+
+/* Hero Giant White Title Hover */
+.hero-title-row{pointer-events:auto}
+.hero h1{
+  cursor:default;
+  -webkit-text-fill-color:transparent;
+}
+.hero h1:hover{
+  -webkit-text-fill-color:var(--mint);
+  color:var(--mint);
+  filter:drop-shadow(0 10px 30px rgba(0,0,0,0.9)) drop-shadow(0 0 26px var(--mint-glow));
+}
+
+/* Navbar, Hero Metadata & All White Text Elements Across Full Scroll */
+.nav-links a:hover,
+.hero-venue-meta span:not(.sep):hover,
+.stage-head h2:hover,
+h2.sec-title:hover,
+.lead:hover,
+.munch-body h3:hover,
+.munch-body p:hover,
+.munch-card:hover .munch-body h3,
+.strain-info h3:hover,
+.strain-info p:hover,
+.strain-card:hover .strain-info h3,
+.counter-text h3:hover,
+.counter-text p:hover,
+.seat-card p:hover,
+.booking-console h3:hover,
+.booking-console .booking-sub:hover,
+.booking-summary:hover,
+.booking-note:hover,
+.knesset-modal h2:hover,
+.modal-desc:hover,
+.meta-val:hover,
+.footer-creator span:hover{
+  color:var(--mint);
+  text-shadow:0 0 18px var(--mint-glow);
+}
+
+/* White-text & Glass Buttons Across the Page */
+.btn-hero-secondary:hover,
+.booking-choice:hover,
+.booking-choice.active:hover,
+.btn-copy-mail:hover,
+.modal-close:hover{
+  color:var(--mint);
+  border-color:var(--mint);
+  text-shadow:0 0 14px var(--mint-glow);
+  box-shadow:0 0 20px rgba(81,247,174,0.22);
+}
+
+/* Primary Gold CTA Buttons: Crisp #51F7AE Rim & Glow on Hover (Preserving Dark Text Legibility) */
+.btn-reserve:hover,
+.btn-hero-primary:hover,
+.btn-send-mail:hover{
+  border-color:var(--mint);
+  box-shadow:0 12px 32px rgba(81,247,174,0.34), 0 6px 22px rgba(224,166,55,0.45);
+}
+
+
+/* ========================================================
+   FIX HERO H1 GRADIENT-BOX GLITCH + BRANDED JOINT LOGO (#249E46)
+   ======================================================== */
+.hero h1{
+  background:none !important;
+  -webkit-background-clip:border-box !important;
+  background-clip:border-box !important;
+  color:#ffffff;
+  -webkit-text-fill-color:currentColor;
+  text-shadow:0 14px 36px rgba(0,0,0,0.88), 0 3px 12px rgba(0,0,0,0.72), 0 0 30px rgba(224,166,55,0.24);
+  filter:none;
+  transition:color .22s ease, text-shadow .22s ease, transform .22s cubic-bezier(0.16,1,0.3,1);
+}
+.hero h1:hover{
+  color:var(--mint);
+  -webkit-text-fill-color:var(--mint);
+  text-shadow:0 12px 34px rgba(0,0,0,0.9), 0 0 28px var(--mint-glow);
+  filter:none;
+}
+.hero .tl{
+  text-shadow:0 3px 16px rgba(0,0,0,0.92), 0 0 24px rgba(224,166,55,0.55);
+}
+.hero-venue-meta{
+  color:#fbf3e6;
+  text-shadow:0 2px 12px rgba(0,0,0,0.98), 0 0 22px rgba(0,0,0,0.92), 0 1px 3px rgba(0,0,0,1);
+}
+
+/* Upgraded Conical Hero Joint Divider */
+.hero-joint{
+  width:clamp(112px,14vw,200px);
+  height:clamp(34px,4.4vw,60px);
+  transform:none;
+  filter:drop-shadow(0 10px 18px rgba(0,0,0,0.75));
+  overflow:visible;
+}
+.hero-joint-svg{overflow:visible;display:block}
+
+/* Upgraded Navbar Conical Joint Logo with Burned-In #249E46 Brand Name & Rising Smoke */
+#logo{
+  padding:0;
+  gap:0;
+  display:inline-flex;
+  align-items:center;
+  overflow:visible;
+}
+.brand-joint-svg{
+  width:clamp(185px, 16vw, 232px);
+  height:auto;
+  overflow:visible;
+  display:block;
+  transform:rotate(-2.5deg);
+  transform-origin:center center;
+  transition:transform .32s cubic-bezier(0.16,1,0.3,1), filter .32s ease;
+  filter:drop-shadow(0 5px 14px rgba(0,0,0,0.68));
+}
+#logo:hover .brand-joint-svg{
+  transform:rotate(2deg) scale(1.07);
+  filter:drop-shadow(0 8px 20px rgba(0,0,0,0.82)) drop-shadow(0 0 16px rgba(36,158,70,0.32));
+}
+
+/* Burned/Stamped #249E46 Green Lettering Pressed Into Hemp Paper */
+.joint-brand-text{
+  fill:#249E46;
+  stroke:rgba(13,64,28,0.55);
+  stroke-width:0.55px;
+  paint-order:stroke fill;
+  opacity:0.94;
+  filter:drop-shadow(0 0.6px 0 rgba(255,248,225,0.45)) drop-shadow(0 -0.5px 0.8px rgba(10,48,20,0.55));
+  transition:fill .22s ease, filter .22s ease;
+}
+#logo:hover .joint-brand-text{
+  fill:#51F7AE;
+  stroke:rgba(16,86,42,0.85);
+  filter:drop-shadow(0 0 6px rgba(81,247,174,0.65));
+}
+
+/* Pulsing Realistic Ember Tip */
+.joint-ember-tip{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:jointEmberPulse 1.7s ease-in-out infinite alternate;
+}
+@keyframes jointEmberPulse{
+  0%{opacity:0.84;filter:url(#emberBloom) brightness(0.95)}
+  100%{opacity:1;filter:url(#emberBloom) brightness(1.38)}
+}
+
+/* Soft Curling Rising Smoke Animation */
+.smoke-wisp{
+  transform-box:fill-box;
+  transform-origin:bottom center;
+  opacity:0;
+}
+.wisp-1{animation:smokeRiseA 3.4s ease-out infinite}
+.wisp-2{animation:smokeRiseB 4.1s ease-out 1.1s infinite}
+.wisp-3{animation:smokeRiseC 3.8s ease-out 2.2s infinite}
+
+#logo:hover .wisp-1{animation-duration:2.3s}
+#logo:hover .wisp-2{animation-duration:2.8s}
+#logo:hover .wisp-3{animation-duration:2.5s}
+
+@keyframes smokeRiseA{
+  0%{opacity:0;transform:translate(0,4px) scale(0.75)}
+  18%{opacity:0.65}
+  65%{opacity:0.35;transform:translate(-5px,-14px) scale(1.18)}
+  100%{opacity:0;transform:translate(-9px,-26px) scale(1.45)}
+}
+@keyframes smokeRiseB{
+  0%{opacity:0;transform:translate(0,4px) scale(0.7)}
+  22%{opacity:0.55}
+  68%{opacity:0.28;transform:translate(5px,-16px) scale(1.22)}
+  100%{opacity:0;transform:translate(8px,-28px) scale(1.5)}
+}
+@keyframes smokeRiseC{
+  0%{opacity:0;transform:translate(0,3px) scale(0.8)}
+  20%{opacity:0.48}
+  70%{opacity:0.22;transform:translate(-3px,-13px) scale(1.25)}
+  100%{opacity:0;transform:translate(2px,-25px) scale(1.55)}
+}
+
+
+/* ========================================================
+   3D SCROLL-FOLLOWING SMOKING JOINT (~87° SLANT, SECRET CTA)
+   ======================================================== */
+.hero-joint-slot{
+  width:clamp(86px, 8.8vw, 134px);
+  height:clamp(112px, 12vw, 168px);
+  flex-shrink:0;
+  pointer-events:none;
+}
+.floating-joint-wrap{
+  position:fixed;
+  top:0;
+  left:0;
+  width:210px;
+  height:340px;
+  z-index:85;
+  pointer-events:none;
+  will-change:transform;
+  transform-origin:center center;
+}
+#joint3d{
+  position:absolute;
+  inset:0;
+  width:210px;
+  height:340px;
+  display:block;
+  pointer-events:none;
+  filter:drop-shadow(0 16px 26px rgba(0,0,0,0.55));
+  transition:filter .25s ease;
+}
+.floating-joint-wrap:has(.floating-joint-btn:hover) #joint3d{
+  filter:drop-shadow(0 18px 30px rgba(0,0,0,0.68)) drop-shadow(0 0 22px rgba(81,247,174,0.28));
+}
+.floating-joint-btn{
+  position:absolute;
+  bottom:22px;
+  left:50%;
+  transform:translateX(-50%) rotate(-3.2deg);
+  width:74px;
+  height:184px;
+  border-radius:999px;
+  background:transparent;
+  border:0;
+  padding:0;
+  cursor:pointer;
+  pointer-events:auto;
+  outline:none;
+  -webkit-tap-highlight-color:transparent;
+}
+.floating-joint-btn:focus-visible{
+  box-shadow:0 0 0 2px rgba(81,247,174,0.8);
+}
+
+
+/* ========================================================
+   UNIFIED #E0A637 AMBER-GOLD SYSTEM & SIGNATURE BUTTON GRADIENTS
+   ======================================================== */
+:root{
+  --gold:#E0A637;
+  --gold-light:#f5cb66;
+  --gold-deep:#b97616;
+  --gold-glow:rgba(224,166,55,0.45);
+  --gold-border:rgba(224,166,55,0.3);
+}
+
+/* Crisp, high-contrast Hero Subtitle in unified #E0A637 */
+.hero .tl{
+  color:var(--gold);
+  font-weight:800;
+  margin-top:18px;
+  text-shadow:
+    0 2px 4px rgba(0,0,0,0.98),
+    0 4px 18px rgba(0,0,0,0.95),
+    0 0 28px rgba(0,0,0,0.85),
+    0 0 20px rgba(224,166,55,0.42);
+}
+
+/* Rich Multi-Stop Amber-Gold Button Gradients with Liquid Sheen Hover */
+.btn-reserve,
+.btn-hero-primary,
+.btn-send-mail{
+  position:relative;
+  overflow:hidden;
+  color:#08160d;
+  border:1px solid rgba(255,222,138,0.85);
+  background:linear-gradient(125deg, #f7cf6c 0%, #E0A637 45%, #c47c18 100%);
+  background-size:220% 220%;
+  background-position:15% 50%;
+  box-shadow:
+    0 8px 26px rgba(224,166,55,0.42),
+    0 2px 8px rgba(0,0,0,0.45),
+    inset 0 1px 0 rgba(255,244,205,0.6);
+  transition:
+    background-position .42s cubic-bezier(0.16,1,0.3,1),
+    transform .22s cubic-bezier(0.16,1,0.3,1),
+    box-shadow .28s ease,
+    border-color .28s ease;
+}
+
+/* Luminous diagonal glass sheen sweep across buttons on hover */
+.btn-reserve::after,
+.btn-hero-primary::after,
+.btn-send-mail::after{
+  content:"";
+  position:absolute;
+  inset:-2px;
+  background:linear-gradient(112deg, transparent 22%, rgba(255,250,224,0.52) 48%, rgba(81,247,174,0.38) 56%, transparent 78%);
+  transform:translateX(120%);
+  transition:transform .58s cubic-bezier(0.16,1,0.3,1);
+  pointer-events:none;
+}
+
+.btn-reserve:hover,
+.btn-hero-primary:hover,
+.btn-send-mail:hover{
+  background:linear-gradient(120deg, #ffdf80 0%, #E0A637 46%, #51F7AE 100%);
+  background-size:220% 220%;
+  background-position:88% 50%;
+  border-color:#51F7AE;
+  transform:translateY(-2px) scale(1.025);
+  box-shadow:
+    0 14px 36px rgba(224,166,55,0.52),
+    0 0 26px rgba(81,247,174,0.34),
+    inset 0 1px 0 rgba(255,255,255,0.72);
+}
+
+.btn-reserve:hover::after,
+.btn-hero-primary:hover::after,
+.btn-send-mail:hover::after{
+  transform:translateX(-120%);
+}
+
+.btn-reserve:active,
+.btn-hero-primary:active,
+.btn-send-mail:active{
+  transform:translateY(0) scale(0.99);
+}
+
+/* Secondary Hero Button & Glass Buttons harmonized with #E0A637 border */
+.btn-hero-secondary{
+  background:linear-gradient(135deg, rgba(10,28,17,0.84) 0%, rgba(22,52,33,0.78) 100%);
+  border-color:rgba(224,166,55,0.48);
+  box-shadow:0 8px 22px rgba(0,0,0,0.45);
+}
+.btn-hero-secondary:hover{
+  background:linear-gradient(135deg, rgba(16,44,26,0.92) 0%, rgba(36,92,56,0.82) 100%);
+  border-color:var(--mint);
+  color:var(--mint);
+}
+
+
+/* ========================================================
+   INTERACTIVE SMOKE-CLOUD VIDEO PROJECTION EXHIBIT (#strains)
+   ======================================================== */
+.smoke-mask-defs{
+  position:absolute;
+  width:1px;
+  height:1px;
+  opacity:0;
+  overflow:hidden;
+  pointer-events:none;
+}
+.strains-cloud-stage{
+  position:relative;
+  margin-bottom:44px;
+  padding:12px 0;
+  cursor:pointer;
+}
+.strains-cloud-stage .lead{
+  margin-bottom:0;
+}
+.strains-header-copy{
+  position:relative;
+  z-index:2;
+  transition:opacity .7s cubic-bezier(0.16,1,0.3,1), filter .7s cubic-bezier(0.16,1,0.3,1), transform .7s cubic-bezier(0.16,1,0.3,1);
+}
+.strains-cloud-stage:hover .strains-header-copy h2.sec-title,
+.strains-cloud-stage:hover .strains-header-copy .lead{
+  color:var(--mint);
+  text-shadow:0 0 20px var(--mint-glow);
+}
+.strains-cloud-stage.cloud-open .strains-header-copy{
+  opacity:0.14;
+  filter:blur(5px);
+  transform:scale(0.985);
+}
+
+/* Wide Organic Smoke Cloud Portal Centered Across the Header Zone */
+.smoke-cloud-portal{
+  position:absolute;
+  top:50%;
+  left:50%;
+  width:min(94vw, 760px);
+  aspect-ratio:16 / 9;
+  transform:translate(-50%, -44%) scale(0.58);
+  opacity:0;
+  filter:blur(18px);
+  pointer-events:none;
+  z-index:28;
+  transition:
+    opacity .85s cubic-bezier(0.16,1,0.3,1),
+    transform .95s cubic-bezier(0.16,1,0.3,1),
+    filter .85s cubic-bezier(0.16,1,0.3,1);
+}
+.strains-cloud-stage.cloud-open .smoke-cloud-portal{
+  opacity:1;
+  transform:translate(-50%, -48%) scale(1);
+  filter:blur(0px);
+}
+.strains-cloud-stage.cloud-dissipating .smoke-cloud-portal{
+  opacity:0;
+  transform:translate(-50%, -56%) scale(1.12);
+  filter:blur(22px);
+  transition:
+    opacity .92s ease-out,
+    transform .95s ease-out,
+    filter .92s ease-out;
+}
+
+/* Soft Luminous Emerald-Gold Vapor Halo Behind the Cloud */
+.cloud-aura-back{
+  position:absolute;
+  inset:-12%;
+  border-radius:50%;
+  background:
+    radial-gradient(ellipse 68% 58% at 50% 50%, rgba(226,246,235,0.22) 0%, rgba(81,247,174,0.14) 38%, rgba(224,166,55,0.08) 62%, transparent 80%);
+  filter:blur(34px);
+  animation:cloudBreathe 5.5s ease-in-out infinite alternate;
+}
+
+/* Layered Organic Billowing Smoke Lobes Around the Perimeter */
+.cloud-puff{
+  position:absolute;
+  border-radius:50%;
+  background:radial-gradient(circle at 50% 50%, rgba(232,246,238,0.42) 0%, rgba(190,224,206,0.22) 48%, transparent 74%);
+  filter:blur(22px);
+  mix-blend-mode:screen;
+}
+.puff-a{width:46%;height:56%;top:-10%;left:8%;animation:puffDriftA 6.2s ease-in-out infinite alternate}
+.puff-b{width:48%;height:58%;top:-12%;right:8%;animation:puffDriftB 7.1s ease-in-out infinite alternate}
+.puff-c{width:42%;height:54%;bottom:-10%;left:14%;animation:puffDriftB 6.6s ease-in-out infinite alternate-reverse}
+.puff-d{width:44%;height:54%;bottom:-12%;right:12%;animation:puffDriftA 7.4s ease-in-out infinite alternate-reverse}
+.puff-e{width:34%;height:60%;top:18%;left:-6%;animation:puffDriftA 5.8s ease-in-out infinite alternate}
+.puff-f{width:34%;height:60%;top:18%;right:-6%;animation:puffDriftB 6.4s ease-in-out infinite alternate}
+
+/* Cloud-Masked Projected Video Layer (Zero Rectangular Corners) */
+.cloud-video-shell{
+  position:relative;
+  width:100%;
+  height:100%;
+  z-index:4;
+  mask:url(#smokeCloudMask);
+  -webkit-mask:url(#smokeCloudMask);
+  overflow:hidden;
+}
+.cloud-video-shell video{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  transform:scale(1.06);
+  filter:contrast(1.06) saturate(1.12) brightness(1.02);
+}
+
+/* Front Gossamer Smoke Wisps Drifting Across the Outer Cloud Rim */
+.cloud-veil{
+  position:absolute;
+  inset:-4%;
+  z-index:6;
+  pointer-events:none;
+  border-radius:50%;
+  filter:blur(18px);
+}
+.veil-1{
+  background:radial-gradient(ellipse 42% 24% at 22% 76%, rgba(236,248,242,0.32) 0%, transparent 72%);
+  animation:veilFloatA 5.2s ease-in-out infinite alternate;
+}
+.veil-2{
+  background:radial-gradient(ellipse 38% 22% at 78% 24%, rgba(215,244,230,0.28) 0%, transparent 72%);
+  animation:veilFloatB 6.0s ease-in-out infinite alternate;
+}
+
+@keyframes cloudBreathe{
+  0%{transform:scale(0.96);opacity:0.78}
+  100%{transform:scale(1.05);opacity:1}
+}
+@keyframes puffDriftA{
+  0%{transform:translate(0,0) scale(0.94)}
+  100%{transform:translate(14px,-10px) scale(1.1)}
+}
+@keyframes puffDriftB{
+  0%{transform:translate(0,0) scale(0.96)}
+  100%{transform:translate(-14px,-12px) scale(1.08)}
+}
+@keyframes veilFloatA{
+  0%{transform:translate(0,0) scale(0.95);opacity:0.65}
+  100%{transform:translate(22px,-14px) scale(1.12);opacity:0.95}
+}
+@keyframes veilFloatB{
+  0%{transform:translate(0,0) scale(0.95);opacity:0.55}
+  100%{transform:translate(-22px,10px) scale(1.1);opacity:0.88}
+}
+
+@media(max-width:700px){
+  .smoke-cloud-portal{
+    width:96vw;
+  }
+}
+
 </style>
-<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
 </head><body>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<div class="astro-grid-overlay" aria-hidden="true"></div>
+<div class="cursor-aura" aria-hidden="true"></div>
 
 <!-- Navigation with Functional Working Anchors & Discreet Reserve Button -->
 <nav id="navbar">
-  <button id="logo" aria-label="טעים ומתוק">
-    <div class="logo-joint">
-      <div class="joint-tip"></div>
-      <div class="joint-body"></div>
-      <div class="joint-ember"></div>
-    </div>
-    טעים ומתוק
+  <button id="logo" aria-label="טעים ומתוק - חזרה למעלה">
+    <svg class="brand-joint-svg" viewBox="0 0 240 62" width="222" height="58" role="img" aria-label="טעים ומתוק">
+      <defs>
+        <linearGradient id="hempPaperGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#f7eedb"/>
+          <stop offset="32%" stop-color="#ece0c5"/>
+          <stop offset="72%" stop-color="#d8c59e"/>
+          <stop offset="100%" stop-color="#b9a37a"/>
+        </linearGradient>
+        <linearGradient id="crutchGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#cfa66b"/>
+          <stop offset="45%" stop-color="#b3864b"/>
+          <stop offset="100%" stop-color="#7c5729"/>
+        </linearGradient>
+        <linearGradient id="ashGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#2c2a28"/>
+          <stop offset="55%" stop-color="#5a5650"/>
+          <stop offset="100%" stop-color="#8b8479"/>
+        </linearGradient>
+        <radialGradient id="emberCore" cx="35%" cy="50%" r="65%">
+          <stop offset="0%" stop-color="#fff0a6"/>
+          <stop offset="35%" stop-color="#ff8a1f"/>
+          <stop offset="75%" stop-color="#ff3300"/>
+          <stop offset="100%" stop-color="#8a1400"/>
+        </radialGradient>
+        <filter id="smokeBlur" x="-40%" y="-60%" width="180%" height="220%">
+          <feGaussianBlur stdDeviation="2.1"/>
+        </filter>
+        <filter id="emberBloom" x="-60%" y="-60%" width="220%" height="220%">
+          <feGaussianBlur stdDeviation="2.6" result="blur"/>
+          <feMerge>
+            <feMergeNode in="blur"/>
+            <feMergeNode in="SourceGraphic"/>
+          </feMerge>
+        </filter>
+      </defs>
+
+      <!-- Animated Rising Smoke Wisps from the Lit Tip -->
+      <g class="joint-smoke-group" filter="url(#smokeBlur)">
+        <path class="smoke-wisp wisp-1" d="M 22 33 C 16 26, 28 20, 20 12 C 15 7, 22 3, 18 -2" fill="none" stroke="rgba(235,248,240,0.52)" stroke-width="3.2" stroke-linecap="round"/>
+        <path class="smoke-wisp wisp-2" d="M 24 31 C 31 24, 17 17, 26 9 C 31 4, 23 0, 28 -5" fill="none" stroke="rgba(215,242,226,0.42)" stroke-width="2.6" stroke-linecap="round"/>
+        <path class="smoke-wisp wisp-3" d="M 20 35 C 12 29, 22 22, 14 14 C 10 9, 17 4, 12 -2" fill="none" stroke="rgba(245,250,245,0.36)" stroke-width="3.8" stroke-linecap="round"/>
+      </g>
+
+      <!-- Conical Hand-Rolled Joint Assembly (Slightly Angled) -->
+      <g class="joint-cone-body" transform="translate(0, 4) rotate(-3.5 128 33)">
+        <!-- Soft drop shadow under the joint -->
+        <polygon points="34,47 186,43 226,41 226,44 186,46 34,50" fill="rgba(0,0,0,0.45)" filter="url(#smokeBlur)"/>
+
+        <!-- Kraft Cardboard Crutch / Filter Tip (Narrow Right End) -->
+        <path d="M 186 27.5 L 226 28.8 C 228 29, 228.5 39.2, 226 39.5 L 186 40.5 Z" fill="url(#crutchGrad)"/>
+        <!-- Subtle crutch paper collar lines -->
+        <line x1="189" y1="27.6" x2="189" y2="40.4" stroke="rgba(60,36,12,0.45)" stroke-width="1"/>
+        <line x1="204" y1="28.1" x2="204" y2="39.9" stroke="rgba(255,232,190,0.22)" stroke-width="0.9"/>
+        <line x1="217" y1="28.5" x2="217" y2="39.6" stroke="rgba(60,36,12,0.28)" stroke-width="0.8"/>
+
+        <!-- Main Flaring Conical Unbleached Hemp Rolling Paper -->
+        <path d="M 35 20.5 L 186 27.5 L 186 40.5 L 35 47.5 C 32.5 41.5, 32.5 26.5, 35 20.5 Z" fill="url(#hempPaperGrad)"/>
+
+        <!-- Subtle Hand-Rolled Paper Seams & Organic Crinkle Shading -->
+        <path d="M 42 22.8 Q 112 29 184 31.2" fill="none" stroke="rgba(145,120,82,0.32)" stroke-width="0.9"/>
+        <path d="M 40 44.6 Q 110 40.8 184 39.2" fill="none" stroke="rgba(95,75,45,0.28)" stroke-width="0.9"/>
+        <path d="M 60 22 L 56 46 M 95 24 L 92 44.5 M 148 26.2 L 146 42.2" stroke="rgba(255,250,238,0.24)" stroke-width="0.8"/>
+        <!-- Subtle organic green herb tint faintly showing through thin paper near tip -->
+        <path d="M 39 22.5 L 62 23.6 L 62 44.4 L 39 45.5 Z" fill="rgba(36,158,70,0.12)"/>
+
+        <!-- Burned / Branded Green Typography directly on the Joint Paper -->
+        <text
+          class="joint-brand-text"
+          x="112"
+          y="39.5"
+          text-anchor="middle"
+          direction="rtl"
+          font-family="Heebo, sans-serif"
+          font-weight="900"
+          font-size="18.5"
+          letter-spacing="-0.3"
+        >טעים ומתוק</text>
+
+        <!-- Charred Organic Ash Ring at the Wide Left Tip -->
+        <path d="M 27 22.8 C 29 21, 32 20.4, 35.5 20.5 C 34 26.5, 34 41.5, 35.5 47.5 C 32 47.6, 29 46.8, 27 45.2 C 25.5 39, 25.5 29, 27 22.8 Z" fill="url(#ashGrad)"/>
+        <!-- Subtle char burn edge on paper -->
+        <path d="M 35.5 20.5 C 37.5 25, 36.2 31, 37.8 35 C 36 39, 37.5 44, 35.5 47.5" fill="none" stroke="rgba(42,24,10,0.68)" stroke-width="1.4"/>
+
+        <!-- Glowing Hot Burning Ember Cherry -->
+        <path class="joint-ember-tip" d="M 21 26.2 C 23.5 23.2, 26.2 22.4, 28.5 23.8 C 27.2 29.5, 27.2 38.5, 28.5 44.2 C 26 45.5, 23.2 44.6, 21 41.6 C 18.8 37.2, 18.8 30.8, 21 26.2 Z" fill="url(#emberCore)" filter="url(#emberBloom)"/>
+      </g>
+    </svg>
   </button>
   <div class="nav-links">
     <a href="#menu">תפריט המנצ'ס</a>
@@ -351,17 +1295,37 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
   <div class="hero-txt">
     <div class="hero-title-row">
       <h1>טעים</h1>
-      <div class="hero-joint">
-        <div class="hj-tip"></div>
-        <div class="hj-body"></div>
-        <div class="hj-ember"></div>
-      </div>
+      <div class="hero-joint-slot" id="heroJointSlot" aria-hidden="true"></div>
       <h1>ומתוק</h1>
     </div>
     <div class="tl">CANNABIS COFFEE SHOP · TEL AVIV</div>
+    <div class="hero-cta-row">
+      <button class="btn-hero-primary" type="button" data-reserve-trigger data-zone="שולחן VIP להערב">
+        <span>הזמן מקום להערב</span> ↗
+      </button>
+      <a class="btn-hero-secondary" href="#menu">לצפייה בתפריט</a>
+    </div>
+    <div class="hero-venue-meta">
+      <span>רח׳ לוינסקי 42, תל אביב</span>
+      <span class="sep" aria-hidden="true">·</span>
+      <span>א׳–ש׳ 11:00–02:00</span>
+      <span class="sep" aria-hidden="true">·</span>
+      <span>כניסה מגיל 21+</span>
+    </div>
   </div>
   <div class="scroll-hint">גללו לתפריט ולמופע ↓</div>
 </header>
+
+<!-- Floating 3D Slightly-Slanted (~87°) Smoking Joint Companion (Secret Reserve Button) -->
+<div class="floating-joint-wrap" id="floatingJointWrap">
+  <canvas id="joint3d" width="210" height="340" aria-hidden="true"></canvas>
+  <button
+    type="button"
+    class="floating-joint-btn"
+    id="floatingJointBtn"
+    aria-label="הזמן מקום"
+  ></button>
+</div>
 
 <!-- Section 0: Cabaret Donuts Choir Marquee & Streaming Loop -->
 <div class="cabaret-stage" id="menu">
@@ -471,9 +1435,63 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
 
 <!-- Real Cannabis Strains Display with Emerald Plates -->
 <section id="strains">
-  <div class="eyebrow">PREMIUM BOTANICAL CATALOG</div>
-  <h2 class="sec-head sec-title">קטלוג הזנים</h2>
-  <p class="lead">צילום בוטני אמיתי של זני הבוטיק שלנו: פרחים דחוסים, שרף טבעי עשיר וג'וינטים מגולגלים ידנית על צלחות זכוכית אזמרגד.</p>
+  <!-- Interactive Smoke-Cloud Projection Exhibit (Hover/Tap to Summon) -->
+  <div class="strains-cloud-stage" id="strainsCloudStage">
+    <!-- Cross-Browser GPU-Smooth Organic Smoke-Cloud SVG Mask -->
+    <svg class="smoke-mask-defs" width="1" height="1" aria-hidden="true">
+      <defs>
+        <radialGradient id="cloudLobeSoft" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="white" stop-opacity="1"/>
+          <stop offset="56%" stop-color="white" stop-opacity="0.96"/>
+          <stop offset="78%" stop-color="white" stop-opacity="0.58"/>
+          <stop offset="100%" stop-color="white" stop-opacity="0"/>
+        </radialGradient>
+        <mask id="smokeCloudMask" maskUnits="objectBoundingBox" maskContentUnits="objectBoundingBox">
+          <rect x="0" y="0" width="1" height="1" fill="black"/>
+          <ellipse cx="0.50" cy="0.52" rx="0.44" ry="0.40" fill="url(#cloudLobeSoft)"/>
+          <ellipse cx="0.27" cy="0.55" rx="0.25" ry="0.30" fill="url(#cloudLobeSoft)"/>
+          <ellipse cx="0.73" cy="0.54" rx="0.25" ry="0.30" fill="url(#cloudLobeSoft)"/>
+          <ellipse cx="0.37" cy="0.34" rx="0.26" ry="0.27" fill="url(#cloudLobeSoft)"/>
+          <ellipse cx="0.63" cy="0.33" rx="0.27" ry="0.27" fill="url(#cloudLobeSoft)"/>
+          <ellipse cx="0.50" cy="0.27" rx="0.25" ry="0.23" fill="url(#cloudLobeSoft)"/>
+          <ellipse cx="0.36" cy="0.70" rx="0.26" ry="0.23" fill="url(#cloudLobeSoft)"/>
+          <ellipse cx="0.64" cy="0.69" rx="0.26" ry="0.23" fill="url(#cloudLobeSoft)"/>
+          <ellipse cx="0.16" cy="0.56" rx="0.15" ry="0.21" fill="url(#cloudLobeSoft)"/>
+          <ellipse cx="0.84" cy="0.55" rx="0.15" ry="0.21" fill="url(#cloudLobeSoft)"/>
+        </mask>
+      </defs>
+    </svg>
+
+    <div class="strains-header-copy">
+      <div class="eyebrow">PREMIUM BOTANICAL CATALOG</div>
+      <h2 class="sec-head sec-title">קטלוג הזנים</h2>
+      <p class="lead">צילום בוטני אמיתי של זני הבוטיק שלנו: פרחים דחוסים, שרף טבעי עשיר וג'וינטים מגולגלים ידנית על צלחות זכוכית אזמרגד.</p>
+    </div>
+
+    <!-- Billowing Smoke Cloud Holographic Video Portal -->
+    <div class="smoke-cloud-portal" aria-hidden="true">
+      <div class="cloud-aura-back"></div>
+      <div class="cloud-puff puff-a"></div>
+      <div class="cloud-puff puff-b"></div>
+      <div class="cloud-puff puff-c"></div>
+      <div class="cloud-puff puff-d"></div>
+      <div class="cloud-puff puff-e"></div>
+      <div class="cloud-puff puff-f"></div>
+
+      <div class="cloud-video-shell">
+        <video
+          id="strainsCloudVideo"
+          src="./assets/aistudio/gemini_generated_video_227b9f34_b3ca46a5.mp4"
+          muted
+          playsinline
+          preload="auto"
+        ></video>
+      </div>
+
+      <div class="cloud-veil veil-1"></div>
+      <div class="cloud-veil veil-2"></div>
+    </div>
+  </div>
 
   <div class="strains-grid">
     <!-- Strain 1 -->
@@ -561,27 +1579,80 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
   <p class="lead">ספות קטיפה מרווחות, תאורת אווירה חמה ומקום אינטימי ומזמין לחבורות חברים.</p>
 
   <div class="seats-grid">
-    <div class="seat-card">
-      <h3>🛋️ ספת החבורה הגדולה</h3>
-      <p>כריות קטיפה עמוקות, שולחן שיש נמוך ומקום מרווח למפגש של 6-8 חברים עם קפה ודונאטס.</p>
+    <div class="seat-card" role="button" tabindex="0" data-reserve-trigger data-zone="ספת החבורה הגדולה">
+      <div>
+        <h3>🛋️ ספת החבורה הגדולה</h3>
+        <p>כריות קטיפה עמוקות, שולחן שיש נמוך ומקום מרווח למפגש של 6-8 חברים עם קפה ודונאטס.</p>
+      </div>
+      <span class="seat-book-hint">שמור פינה זו ↗</span>
     </div>
-    <div class="seat-card">
-      <h3>🌌 מרפסת הגג</h3>
-      <p>באוויר הפתוח של תל אביב, תאורת פנסים עמומה ובריזה נעימה עם מבט פנורמי על אורות העיר.</p>
+    <div class="seat-card" role="button" tabindex="0" data-reserve-trigger data-zone="מרפסת הגג">
+      <div>
+        <h3>🌌 מרפסת הגג</h3>
+        <p>באוויר הפתוח של תל אביב, תאורת פנסים עמומה ובריזה נעימה עם מבט פנורמי על אורות העיר.</p>
+      </div>
+      <span class="seat-book-hint">שמור פינה זו ↗</span>
     </div>
-    <div class="seat-card">
-      <h3>🍷 לאונג' הקופי שופ הנסתר</h3>
-      <p>מוזיקת ג'אז רגועה ברקע, כורסאות עור רחבות ותה חליטות נענע חם לרגעים של שקט.</p>
+    <div class="seat-card" role="button" tabindex="0" data-reserve-trigger data-zone="לאונג׳ הקופי שופ הנסתר">
+      <div>
+        <h3>🍷 לאונג' הקופי שופ הנסתר</h3>
+        <p>מוזיקת ג'אז רגועה ברקע, כורסאות עור רחבות ותה חליטות נענע חם לרגעים של שקט.</p>
+      </div>
+      <span class="seat-book-hint">שמור פינה זו ↗</span>
     </div>
-    <div class="seat-card">
-      <h3>☕ בר הדלפק</h3>
-      <p>ישיבה גבוהה מול הוויטרינה של הגמד, הבריסטה ומגשי המאפים שיוצאים פריכים מהתנור.</p>
+    <div class="seat-card" role="button" tabindex="0" data-reserve-trigger data-zone="בר הדלפק">
+      <div>
+        <h3>☕ בר הדלפק</h3>
+        <p>ישיבה גבוהה מול הוויטרינה של הגמד, הבריסטה ומגשי המאפים שיוצאים פריכים מהתנור.</p>
+      </div>
+      <span class="seat-book-hint">שמור פינה זו ↗</span>
+    </div>
+  </div>
+
+  <!-- Interactive Realistic Table Reservation Bar (Springs the Knesset Petition Reveal) -->
+  <div class="booking-console" id="bookingConsole">
+    <div>
+      <h3>הזמנת שולחן להערב · תל אביב</h3>
+      <p class="booking-sub">בחרו הרכב, שעה ואזור ישיבה — אישור מיידי ללא המתנה.</p>
+      <div class="booking-groups">
+        <div class="booking-row">
+          <span class="booking-label">כמה חברים</span>
+          <button type="button" class="booking-choice" data-booking-group="guests" data-booking-value="2 חברים">2 חברים</button>
+          <button type="button" class="booking-choice active" data-booking-group="guests" data-booking-value="4 חברים">4 חברים</button>
+          <button type="button" class="booking-choice" data-booking-group="guests" data-booking-value="6–8 חברים">6–8 חברים</button>
+        </div>
+        <div class="booking-row">
+          <span class="booking-label">שעה להערב</span>
+          <button type="button" class="booking-choice" data-booking-group="time" data-booking-value="20:30">20:30</button>
+          <button type="button" class="booking-choice active" data-booking-group="time" data-booking-value="21:30">21:30</button>
+          <button type="button" class="booking-choice" data-booking-group="time" data-booking-value="23:00">23:00</button>
+        </div>
+        <div class="booking-row">
+          <span class="booking-label">אזור ישיבה</span>
+          <button type="button" class="booking-choice active" data-booking-group="zone" data-booking-value="ספת החבורה הגדולה">ספת החבורה</button>
+          <button type="button" class="booking-choice" data-booking-group="zone" data-booking-value="מרפסת הגג">מרפסת הגג</button>
+          <button type="button" class="booking-choice" data-booking-group="zone" data-booking-value="לאונג׳ הקופי שופ הנסתר">הלאונג׳ הנסתר</button>
+          <button type="button" class="booking-choice" data-booking-group="zone" data-booking-value="בר הדלפק">בר הדלפק</button>
+        </div>
+      </div>
+    </div>
+    <div class="booking-cta-box">
+      <div class="booking-summary" id="bookingSummary">שולחן ל-4 חברים · הערב ב-21:30 · ספת החבורה הגדולה</div>
+      <button type="button" id="confirmBookingBtn" class="btn-hero-primary btn-full">
+        <span>אישור הזמנת מקום</span> ↗
+      </button>
+      <div class="booking-note">ללא עלות ביטול · שמירת שולחן ל-15 דקות</div>
     </div>
   </div>
 </section>
 
 <footer>
-  טעים ומתוק · קופי שופ קנאביס תל אביב · תפריט, זנים ותצוגת מופע חי
+  <div class="footer-brand-line">טעים ומתוק · קופי שופ קנאביס תל אביב · תפריט, זנים ותצוגת מופע חי</div>
+  <div class="footer-creator">
+    <span>נוצר על ידי <strong>רפי</strong></span>
+    <span aria-hidden="true">·</span>
+    <span>פרויקט דמו ויוזמה אזרחית להסדרת הקנאביס בישראל</span>
+  </div>
 </footer>
 
 <!-- ========================================================
@@ -591,6 +1662,7 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
   <div class="knesset-modal" role="dialog" aria-modal="true">
     <button class="modal-close" id="closeModalBtn" aria-label="סגור חלון">✕</button>
     <span class="modal-badge">יוזמת אזרחים ללגליזציה</span>
+    <div class="modal-booking-wink" id="modalBookingWink"></div>
     <h2>יש מקום לדיון? הקופי שופ הזה עדיין דמיוני. הפנייה לכנסת אמיתית.</h2>
     <p class="modal-desc">
       לחיצה נוספת על ״הזמן מקום״ תפתח טיוטה מוכנה באפליקציית הדואר שלך. רק לחיצה על ״שליחה״ שם תשלח את הפנייה בפועל. ניתן לערוך את הנוסח כרצונך.
@@ -633,125 +1705,7 @@ footer{text-align:center;padding:60px 5vw;border-top:1px solid var(--gold-border
 </div>
 
 <!-- 3D Donut Script -->
-<script type="module">
-import * as THREE from 'three';
-
-const cv = document.getElementById('three');
-const hero = document.getElementById('hero');
-const renderer = new THREE.WebGLRenderer({canvas: cv, antialias: true, alpha: true});
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-renderer.toneMapping = THREE.ACESFilmicToneMapping;
-
-const scene = new THREE.Scene();
-const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 50);
-camera.position.set(0, 0, 7.5);
-
-scene.add(new THREE.HemisphereLight(0xe8fbe8, 0x122f1c, 1.3));
-const keyLight = new THREE.DirectionalLight(0xfff6dd, 3.2);
-keyLight.position.set(4, 6, 6);
-scene.add(keyLight);
-const rimLight = new THREE.PointLight(0x2e7345, 60, 20);
-rimLight.position.set(-5, -2, 3);
-scene.add(rimLight);
-
-const R = 1.7, tr = 0.78;
-const donutGroup = new THREE.Group();
-
-// Donut Dough
-const doughGeo = new THREE.TorusGeometry(R, tr, 64, 160);
-const doughMat = new THREE.MeshStandardMaterial({color: 0xd9964a, roughness: 0.72});
-donutGroup.add(new THREE.Mesh(doughGeo, doughMat));
-
-// Glaze
-const glazeMat = new THREE.MeshPhysicalMaterial({
-  color: 0xff7fb5,
-  roughness: 0.2,
-  clearcoat: 1.0,
-  clearcoatRoughness: 0.12,
-  side: THREE.DoubleSide
-});
-glazeMat.onBeforeCompile = (sh) => {
-  sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vP;')
-    .replace('#include <begin_vertex>', '#include <begin_vertex>\nvP = position;');
-  sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vP;')
-    .replace('void main() {', 'void main() { float a = atan(vP.y, vP.x); if(vP.z < 0.12 + 0.14*sin(a*7.0) + 0.08*sin(a*13.0 + 1.0)) discard;');
-};
-const glaze = new THREE.Mesh(new THREE.TorusGeometry(R, tr * 1.045, 64, 160), glazeMat);
-donutGroup.add(glaze);
-
-// Colorful Sprinkles
-const cols = [0xffffff, 0xffd23f, 0x7fe0c3, 0x6fa8ff, 0xc79bff, 0xff5a5a];
-const capGeo = new THREE.CapsuleGeometry(0.022, 0.1, 4, 8);
-for(let i = 0; i < 150; i++){
-  const u = Math.random() * Math.PI * 2;
-  const v = (0.12 + Math.random() * 0.76) * Math.PI;
-  const rr = tr * 1.06;
-  const x = (R + rr * Math.cos(v)) * Math.cos(u);
-  const y = (R + rr * Math.cos(v)) * Math.sin(u);
-  const z = rr * Math.sin(v);
-  if(z < 0.2) continue;
-  const spr = new THREE.Mesh(capGeo, new THREE.MeshStandardMaterial({color: cols[i % 6], roughness: 0.4}));
-  spr.position.set(x, y, z);
-  spr.rotation.set(Math.random() * 6, Math.random() * 6, Math.random() * 6);
-  donutGroup.add(spr);
-}
-
-// Procedural Cannabis Leaves Embedded on the Donut
-function createCannabisLeaf(){
-  const leafGroup = new THREE.Group();
-  const mat = new THREE.MeshStandardMaterial({color: 0x1e6634, roughness: 0.35, side: THREE.DoubleSide});
-  const angles = [-0.65, -0.32, 0, 0.32, 0.65];
-  const lengths = [0.18, 0.26, 0.32, 0.26, 0.18];
-  angles.forEach((ang, idx) => {
-    const len = lengths[idx];
-    const geo = new THREE.ConeGeometry(0.042, len, 5);
-    const m = new THREE.Mesh(geo, mat);
-    m.position.set(Math.sin(ang) * len * 0.5, Math.cos(ang) * len * 0.5, 0);
-    m.rotation.z = -ang;
-    leafGroup.add(m);
-  });
-  return leafGroup;
-}
-
-for(let i = 0; i < 12; i++){
-  const leaf = createCannabisLeaf();
-  const u = (i / 12) * Math.PI * 2 + Math.random() * 0.2;
-  const v = (0.22 + Math.random() * 0.5) * Math.PI;
-  const rr = tr * 1.07;
-  const x = (R + rr * Math.cos(v)) * Math.cos(u);
-  const y = (R + rr * Math.cos(v)) * Math.sin(u);
-  const z = rr * Math.sin(v);
-  leaf.position.set(x, y, z);
-  leaf.lookAt(x * 1.8, y * 1.8, z * 2.2);
-  donutGroup.add(leaf);
-}
-
-donutGroup.rotation.x = -1.0;
-scene.add(donutGroup);
-
-function resize(){
-  const w = hero.clientWidth, h = hero.clientHeight;
-  renderer.setSize(w, h, false);
-  camera.aspect = w / h;
-  camera.updateProjectionMatrix();
-}
-resize();
-window.addEventListener('resize', resize);
-
-let mx = 0, my = 0;
-window.addEventListener('pointermove', e => {
-  mx = (e.clientX / window.innerWidth) - 0.5;
-  my = (e.clientY / window.innerHeight) - 0.5;
-});
-
-renderer.setAnimationLoop(t => {
-  donutGroup.rotation.z = t / 2400;
-  donutGroup.rotation.x = -1.0 + my * 0.45 + Math.sin(t / 1800) * 0.1;
-  donutGroup.rotation.y = mx * 0.6;
-  donutGroup.position.y = Math.sin(t / 900) * 0.12;
-  renderer.render(scene, camera);
-});
-</script>
+<script type="module" src="/src/main.ts"></script>
 
 <!-- Gnome Interaction Script -->
 <script>
@@ -792,11 +1746,25 @@ const copyBtn = document.getElementById('copyTextBtn');
 const bodyArea = document.getElementById('emailBody');
 const feedback = document.getElementById('copyFeedback');
 
-function openModal(){
+const winkEl = document.getElementById('modalBookingWink');
+function openModal(contextNote){
+  if (winkEl) {
+    if (typeof contextNote === 'string' && contextNote.trim()) {
+      winkEl.textContent = contextNote + ' — כמעט! 😉';
+      winkEl.classList.add('show');
+    } else {
+      winkEl.textContent = '';
+      winkEl.classList.remove('show');
+    }
+  }
   modal.classList.add('active');
   document.body.style.overflow = 'hidden';
   updateMailtoLink();
 }
+window.openKnessetModal = openModal;
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && modal.classList.contains('active')) closeModal();
+});
 
 function closeModal(){
   modal.classList.remove('active');
@@ -813,7 +1781,7 @@ function updateMailtoLink(){
 
 bodyArea.addEventListener('input', updateMailtoLink);
 
-openBtn.addEventListener('click', openModal);
+openBtn.addEventListener('click', () => openModal());
 closeBtn.addEventListener('click', closeModal);
 modal.addEventListener('click', (e) => {
   if(e.target === modal) closeModal();
